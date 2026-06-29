@@ -33,6 +33,7 @@
 
 - [Item popups (JS)](https://github.com/meta-is-beta/horadric-helper)
 - [stash indexer (Rust)](https://github.com/maximumstock/poe-stash-indexer)
+- [PoE2 toolkit (TS)](https://github.com/rajtik76/poe2-toolkit) - Passive tree renderer (geometry core plus a React view) with a GGPK reader and data extractors. Ships no game data.
 
 ### Data
 
